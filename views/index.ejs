@@ -1,0 +1,46 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Rubik+Dirt&display=swap" rel="stylesheet">
+
+
+   <!-- Tailwind Config: Add Rubik Dirt to fontFamily -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            rubikdirt: ['"Rubik Dirt"', 'cursive'],
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body>
+
+  <div id="main" class="flex w-full h-screen">
+
+    <div id="left-scale" class="w-22 h-screen border border-r-lime-500 bg-gray-900"></div>
+
+    <div id="container" class="flex items-center justify-evenly w-full h-screen bg-gray-900">
+      <h1 class="text-6xl font-extrabold text-lime-500 font-rubikdirt">
+        GreenSlip <br><span class="text-gray-100">& Take Notes</span>
+      </h1>
+      <button class="text-2xl font-bold font-rubikdirt text-white bg-cyan-500 p-2 rounded-lg shadow-lg hover:bg-cyan-600 transition duration-300 ease-in-out">
+  Get Started
+</button>
+
+    </div>
+
+    <div id="right-scale" class="w-22 h-screen border border-l-lime-500 bg-gray-900"></div>
+  </div>
+
+</body>
+
+  </body>
+</html>

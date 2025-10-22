@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sticky Note Board</title>
+  <link href="https://fonts.googleapis.com/css?family=Gloria+Hallelujah" rel="stylesheet" type="text/css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    textarea {
+      font-family: 'Gloria Hallelujah', cursive;
+    }
+  </style>
+</head>
+<body class="bg-[#EAF2E3]">
+
+  <a href="javascript:;" class="button add_new float-right mt-6 mr-12 bg-red-600 text-white px-4 py-2 rounded font-medium no-underline">
+    Add New Note
+  </a>
+
+  <div id="board" class="pt-24 px-8 mt-10 flex flex-wrap gap-6">
+    <div class="note draggable relative bg-yellow-200 p-4 w-[300px] min-h-[300px] shadow-md transform rotate-2 skew-x-[-1] skew-y-1 transition duration-150 z-[1] hover:cursor-move">
+      <div class="text">
+        <textarea class="cnt w-full h-full bg-transparent resize-y p-2 text-base focus:outline-none focus:ring-2 focus:ring-gray-300" placeholder="Enter note description here"></textarea>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
